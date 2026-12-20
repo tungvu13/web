@@ -98,26 +98,45 @@
         .tracklist h4{
             margin-left: 20px;
         }
+        header{
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background-color: #181818;
+            font-family: 'Inter', sans-serif;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+        .nav a{
+            color: #F2F2F2;
+            text-decoration: none;
+        }
     </style>
 </head>
 <body>
+    <header>
+        <nav class="nav">
+            <a href="#open">Úvod</a>
+            <a href="#clenove">Členové</a>
+            <a href="#albumss">Alba</a>
+        </nav>
+    </header>
 
-    <div class="nav">
-        <p>
+    <section id="open">
+        <section class="open">
+            <h1>Arctic Monkeys</h1>
+            <p>
+                Arctic Monkeys jsou britská indie rocková kapela pocházející z anglického Sheffieldu, založená v roce 2002. Do širšího povědomí se dostali díky svému debutovému albu *Whatever People Say I Am, That's What I'm Not* (2006), které se stalo nejrychleji prodávaným debutovým albem v historii britské hudby. 
 
-        </p>
-    </div>
-
-    <section class="open">
-        <h1>Arctic Monkeys</h1>
-        <p>
-            Arctic Monkeys jsou britská indie rocková kapela pocházející z anglického Sheffieldu, založená v roce 2002. Do širšího povědomí se dostali díky svému debutovému albu *Whatever People Say I Am, That's What I'm Not* (2006), které se stalo nejrychleji prodávaným debutovým albem v historii britské hudby. 
-
-            Během své kariéry si kapela vybudovala charakteristický zvuk, který se postupně vyvíjel od syrového indie rocku přes psychedelické a experimentální prvky až po melancholičtější a atmosféričtější skladby. Jejich tvorba je známá především osobitými texty Alexe Turnera, výraznými kytarovými riffy a neustálým hudebním vývojem.
-        </p>
+                Během své kariéry si kapela vybudovala charakteristický zvuk, který se postupně vyvíjel od syrového indie rocku přes psychedelické a experimentální prvky až po melancholičtější a atmosféričtější skladby. Jejich tvorba je známá především osobitými texty Alexe Turnera, výraznými kytarovými riffy a neustálým hudebním vývojem.
+            </p>
+        </section>
     </section>
 
-    <h2 class="clen">Členové</h2>
+    <section id="clenove">
+        <h2 class="clen">Členové</h2>
+    </section>
     <section class="members">
 
         <div class="member">
@@ -162,7 +181,9 @@
 
     </section>
 
-    <h1 style="text-align: center;">Alba</h1>
+    <section id="albumss">
+        <h1 style="text-align: center;">Alba</h1>
+    </section>    
         <div class="albums">
 
             <section class="alb">
