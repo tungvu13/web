@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Arctic Monkeys</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
     <style>
         .open{
             text-align: center;
@@ -16,35 +19,108 @@
             grid-template-columns: 1fr 1fr;
             gap: 10px;
             padding: 15px;
-            border: 2px solid black;
+            border: 2px solid #F2F2F2;
+            
         }
         .member{
-            border: 1px solid black;
+            border: 1px solid #F2F2F2;
             padding: 20px
         }
         img{
             height: 200px;
             width: 200px;
         }
+        .albums{
+            display: grid;
+            grid-template-rows: auto;
+            gap: 30px;
+        }
+        body{
+            background-color: #181818;
+            color: #F2F2F2;
+            font-family: 'Inter', sans-serif;
+        }
+        .description{
+            font-size: 12px;
+            color: #858585;
+            font-style: italic;
+        }
+        .albdescription{
+            color: #858585;
+            font-weight: 400;
+            line-height: 1.6;
+        }
+        h1{
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+        }
+        h2{
+            font-family: 'Playfair Display', serif;
+            font-weight: 700; 
+        }
+        h3{
+            font-family: 'Playfair Display', serif;
+            font-weight: 700; 
+        }
+        h4{
+            font-family: 'Playfair Display', serif;
+            font-weight: 700; 
+        }
+        .ainfo{
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+        .ainfo img{
+            width: 200px;
+        }
+        .alb{
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 10px 20px;
+            align-items: start;
+        }
+        .alb h3{
+            grid-column: 1 / -1;
+            margin: 0;
+        }
+        .tracklist{
+            grid-column: 2;
+        }
+        .albdescription{
+            grid-column: 1 / -1;
+            margin: 0;
+        }
+        .songs{
+            max-height: 150px;
+            overflow-y: auto;
+        }
+        .tracklist h4{
+            margin-left: 20px;
+        }
     </style>
 </head>
 <body>
-    <div>
-        
+
+    <div class="nav">
+        <p>
+
+        </p>
     </div>
-    <div class="open">
+
+    <section class="open">
         <h1>Arctic Monkeys</h1>
-        <h2>Kdo to jsou?</h2>
         <p>
             Arctic Monkeys je britská kapela, založena v roku 2002.
         </p>
-    </div>
-        <h2 class="clen">Členové</h2>
-    <div class="members">
+    </section>
+
+    <h2 class="clen">Členové</h2>
+    <section class="members">
 
         <div class="member">
             <h3>Alex Turner</h3>
-            <p style="font-size: 12px;">
+            <p class="description">
                 Zpěvák, kytarista
             </p>
             <p>
@@ -54,7 +130,7 @@
 
         <div class="member">
             <h3>Matt Helders</h3>
-            <p style="font-size: 12px;">
+            <p class="description">
                 Bubeník
             </p>
             <p>
@@ -64,7 +140,7 @@
         
         <div class="member">    
             <h3>Jamie Cook</h3>
-            <p style="font-size: 12px;">
+            <p class="description">
                 Kytarista
             </p>
             <p>
@@ -74,7 +150,7 @@
 
         <div class="member">
             <h3>Nick O'Malley</h3>
-            <p style="font-size: 12px;">
+            <p class="description">
                 Baskytarista
             </p>
             <p>
@@ -82,173 +158,196 @@
             </p>
         </div>
 
-    </div>
-
-    <h2 style="text-align: center;">Alba</h2>
-    <section>
-        <h3>Whatever People Say I Am, That's What I'm Not</h3>
-        <img src="img/wpsiatwin.jpg" alt="album cover">
-        <p>2006 · První Album</p>
-        <p>
-            Syrový a energický pohled na britskou mládež, noční život a mezilidské vztahy. Album charakterizují rychlé kytarové riffy, výrazné bicí a osobité texty Alexe Turnera.
-        </p>
-        <h4>Seznam Skladeb</h4>
-        <ol>
-            <li>The View from the Afternoon</li>
-            <li>I Bet You Look Good on the Dancefloor</li>
-            <li>Fake Tales of San Francisco</li>
-            <li>Dancing Shoes</li>
-            <li>You Probably Couldn't See for the Lights but You Were Staring Straight at Me</li>
-            <li>Still Take You Home</li>
-            <li>Riot Van</li>
-            <li>Red Light Indicates Doors Are Secured</li>
-            <li>Mardy Bum</li>
-            <li>Perhaps Vampires Is a Bit Strong But…</li>
-            <li>When the Sun Goes Down</li>
-            <li>From the Ritz to the Rubble</li>
-            <li>A Certain Romance</li>
-        </ol>
     </section>
 
-    <section>
-        <h3>Favourite Worst Nightmare</h3>
-        <img src="img/nightmare.jpg" alt="album cover">
-        <p>2007 · Druhé Album</p>
-        <p>
-            Rychlejší, tvrdší a hudebně propracovanější pokračování debutu. Pod energickým zvukem se skrývají témata nostalgie, nevydařených vztahů a postupné ztráty mládí.
-        </p>
-        <h4>Seznam Skladeb</h4>
-        <ol>
-            <li>Brianstorm</li>
-            <li>Teddy Picker</li>
-            <li>D is for Dangerous</li>
-            <li>Balaclava</li>
-            <li>Fluorescent Adolescent</li>
-            <li>Only Ones Who Know</li>
-            <li>Do Me a Favour</li>
-            <li>This House Is a Circus</li>
-            <li>If You Were There, Beware</li>
-            <li>The Bad Thing</li>
-            <li>Old Yellow Bricks</li>
-            <li>505</li>
-        </ol>
-    </section>
+    <h1 style="text-align: center;">Alba</h1>
+        <div class="albums">
 
-    <section>
-        <h3>Humbug</h3>
-        <img src="img/humbug.jpeg" alt="album cover">
-        <p>2009 · Třetí Album</p>
-        <p>
-            Temnější a experimentálnější odklon od předchozí tvorby, inspirovaný psychedelickým a pouštním rockem. Atmosférické instrumentály a tajemné texty vytvářejí místy až hypnotickou náladu.
-        </p>
-        <h4>Seznam Skladeb</h4>
-        <ol>
-            <li>My Propeller</li>
-            <li>Crying Lightning</li>
-            <li>Dangerous Animals</li>
-            <li>Secret Door</li>
-            <li>Potion Approaching</li>
-            <li>Fire and the Thud</li>
-            <li>Cornerstone</li>
-            <li>Dance Little Liar</li>
-            <li>Pretty Visitors</li>
-            <li>The Jeweller's Hands</li>
-        </ol>
-    </section>
+            <section class="alb">
+                <h3>Whatever People Say I Am, That's What I'm Not</h3>
+                <p class="albdescription">2006 · První Album</p>
+                <div class="ainfo">
+                    <img src="img/wpsiatwin.jpg" alt="album cover">
 
-    <section>
-        <h3>Suck It and See</h3>
-        <img src="img/suck.jpg" alt="album cover">
-        <p>2011 · Čtvrté Album</p>
-        <p>
-            Návrat k melodičtějšímu kytarovému rocku, který kombinuje energické skladby s jemnějšími a zasněnými melodiemi. Přestože působí optimističtěji, jeho texty často ukrývají melancholii a touhu.
-        </p>
-        <h4>Seznam Skladeb</h4>
-        <ol>
-            <li>She's Thunderstorms</li>
-            <li>Black Treacle</li>
-            <li>Brick by Brick</li>
-            <li>The Hellcat Sprangled Shalalala</li>
-            <li>Don't Sit Down 'Cause I've Moved Your Chair</li>
-            <li>Library Pictures</li>
-            <li>All My Own Stunts</li>
-            <li>Reckless Serenade</li>
-            <li>Piledriver Waltz</li>
-            <li>Love is a Laserquest</li>
-            <li>Suck It and See</li>
-            <li>That's Where You're Wrong</li>
-        </ol>
-    </section>
+                    <div class="adesc">
+                        <p>
+                            Syrový a energický pohled na britskou mládež, noční život a mezilidské vztahy. Album charakterizují rychlé kytarové riffy, výrazné bicí a osobité texty Alexe Turnera.                    
+                        </p>
+                    </div>
+                </div>
+                <div class="tracklist">
+                    <h4>Seznam Skladeb</h4>
 
-    <section>
-        <h3>AM</h3>
-        <img src="img/am.avif" alt="album cover">
-        <p>2013 · Páté Album</p>
-        <p>
-            Magnum opus Arctic Monkeys. Album AM kombinuje alternativní rock s prvky R&B a hip-hopu a vytváří temnou, podmanivou atmosféru nočního života. Pod chytlavými riffy a sebevědomým zvukem se skrývají témata touhy, osamělosti, posedlosti a komplikovaných vztahů.
-        </p>
-        <h4>Seznam Skladeb</h4>
-        <ol>
-            <li>Do I Wanna Know?</li>
-            <li>R U Mine?</li>
-            <li>One for the Road</li>
-            <li>Arabella</li>
-            <li>I Want It All</li>
-            <li>No. 1 Party Anthem</li>
-            <li>Mad Sounds</li>
-            <li>Fireside</li>
-            <li>Why'd You Only Call Me When You're High?</li>
-            <li>Snap Out of It</li>
-            <li>Knee Socks</li>
-            <li>I Wanna Be Yours</li>
-        </ol>
-    </section>
+                    <div class="songs">
+                        <ol>
+                            <li>The View from the Afternoon</li>
+                            <li>I Bet You Look Good on the Dancefloor</li>
+                            <li>Fake Tales of San Francisco</li>
+                            <li>Dancing Shoes</li>
+                            <li>You Probably Couldn't See for the Lights but You Were Staring Straight at Me</li>
+                            <li>Still Take You Home</li>
+                            <li>Riot Van</li>
+                            <li>Red Light Indicates Doors Are Secured</li>
+                            <li>Mardy Bum</li>
+                            <li>Perhaps Vampires Is a Bit Strong But…</li>
+                            <li>When the Sun Goes Down</li>
+                            <li>From the Ritz to the Rubble</li>
+                            <li>A Certain Romance</li>
+                        </ol>
+                    </div>
+                </div>
+            </section>
 
-    <section>
-        <h3>Tranquility Base Hotel & Casino</h3>
-        <img src="img/tranquility.webp" alt="album cover">
-        <p>2018 · Šesté Album</p>
-        <p>
-            Výrazná změna směrem k psychedelickému popu a klavírně orientovanému lounge rocku. Prostřednictvím surrealistického prostředí lunárního hotelu zkoumá konzumní společnost, technologie, slávu a moderní svět.
-        </p>
-        <h4>Seznam Skladeb</h4>
-        <ol>
-            <li>Star Treatment</li>
-            <li>One Point Perspective</li>
-            <li>American Sports</li>
-            <li>Tranquility Base Hotel & Casino</li>
-            <li>Golden Trunks</li>
-            <li>Four Out of Five</li>
-            <li>The World's First Ever Monster Truck Front Flip</li>
-            <li>Science Fiction</li>
-            <li>She Looks Like Fun</li>
-            <li>Batphone</li>
-            <li>The Ultracheese</li>
-        </ol>
-    </section>
+            <section class="alb">
+                <h3>Favourite Worst Nightmare</h3>
+                <p class="albdescription">2007 · Druhé Album</p>
+                <div class="ainfo">
+                    <img src="img/nightmare.jpg" alt="album cover">
 
+                    <div class="adesc">
+                        <p>
+                            Rychlejší, tvrdší a hudebně propracovanější pokračování debutu. Pod energickým zvukem se skrývají témata nostalgie,  nevydařených vztahů a postupné ztráty mládí.
+                        </p>
+                    </div>
+                </div>
 
-    <section>
-        <h3>The Car</h3>
-        <img src="img/car.jpeg" alt="album cover">
-        <p>2022 · Sedmé Album</p>
-        <p>
-            Filmově laděné album založené na orchestrálních aranžích, elegantních melodiích a jemných funkových prvcích. Jeho introspektivní texty se zabývají nostalgií, identitou a vztahem mezi realitou a předstíráním.
-        </p>
-        <h4>Seznam Skladeb</h4>
-        <ol>
-            <li>There'd Better Be a Mirrorball</li>
-            <li>I Ain't Quite Where I Think I Am</li>
-            <li>Sculptures of Anything Goes</li>
-            <li>Jet Skis on the Moat</li>
-            <li>Body Paint</li>
-            <li>The Car</li>
-            <li>Big Ideas</li>
-            <li>Hello You</li>
-            <li>Mr Schwartz</li>
-            <li>Perfect Sense</li>
-        </ol>
-    </section>
+                <div class="tracklist">
+                    <h4>Seznam Skladeb</h4>
 
+                    <div class="songs">
+                        <ol>
+                            <li>Brianstorm</li>
+                            <li>Teddy Picker</li>
+                            <li>D is for Dangerous</li>
+                            <li>Balaclava</li>
+                            <li>Fluorescent Adolescent</li>
+                            <li>Only Ones Who Know</li>
+                            <li>Do Me a Favour</li>
+                            <li>This House Is a Circus</li>
+                            <li>If You Were There, Beware</li>
+                            <li>The Bad Thing</li>
+                            <li>Old Yellow Bricks</li>
+                            <li>505</li>
+                        </ol>
+                    </div>
+                </div>
+            </section>
+
+            <section class="alb">
+                <h3>Humbug</h3>
+                <img src="img/humbug.jpeg" alt="album cover">
+                <p class="albdescription">2009 · Třetí Album</p>
+                <p>
+                    Temnější a experimentálnější odklon od předchozí tvorby, inspirovaný psychedelickým a pouštním rockem. Atmosférické instrumentály a tajemné texty vytvářejí místy až hypnotickou náladu.
+                </p>
+                <h4>Seznam Skladeb</h4>
+                <ol>
+                    <li>My Propeller</li>
+                    <li>Crying Lightning</li>
+                    <li>Dangerous Animals</li>
+                    <li>Secret Door</li>
+                    <li>Potion Approaching</li>
+                    <li>Fire and the Thud</li>
+                    <li>Cornerstone</li>
+                    <li>Dance Little Liar</li>
+                    <li>Pretty Visitors</li>
+                    <li>The Jeweller's Hands</li>
+                </ol>
+            </section>
+
+            <section class="alb">
+                <h3>Suck It and See</h3>
+                <img src="img/suck.jpg" alt="album cover">
+                <p class="albdescription">2011 · Čtvrté Album</p>
+                <p>
+                    Návrat k melodičtějšímu kytarovému rocku, který kombinuje energické skladby s jemnějšími a zasněnými melodiemi. Přestože působí optimističtěji, jeho texty často ukrývají melancholii a touhu.
+                </p>
+                <h4>Seznam Skladeb</h4>
+                <ol>
+                    <li>She's Thunderstorms</li>
+                    <li>Black Treacle</li>
+                    <li>Brick by Brick</li>
+                    <li>The Hellcat Sprangled Shalalala</li>
+                    <li>Don't Sit Down 'Cause I've Moved Your Chair</li>
+                    <li>Library Pictures</li>
+                    <li>All My Own Stunts</li>
+                    <li>Reckless Serenade</li>
+                    <li>Piledriver Waltz</li>
+                    <li>Love is a Laserquest</li>
+                    <li>Suck It and See</li>
+                    <li>That's Where You're Wrong</li>
+                </ol>
+            </section>
+
+            <section class="alb">
+                <h3>AM</h3>
+                <img src="img/am.avif" alt="album cover">
+                <p class="albdescription">2013 · Páté Album</p>
+                <p>
+                    Magnum opus Arctic Monkeys. Album AM kombinuje alternativní rock s prvky R&B a hip-hopu a vytváří temnou, podmanivou atmosféru nočního života. Pod chytlavými riffy a sebevědomým zvukem se skrývají témata touhy, osamělosti, posedlosti a komplikovaných vztahů.
+                </p>
+                <h4>Seznam Skladeb</h4>
+                <ol>
+                    <li>Do I Wanna Know?</li>
+                    <li>R U Mine?</li>
+                    <li>One for the Road</li>
+                    <li>Arabella</li>
+                    <li>I Want It All</li>
+                    <li>No. 1 Party Anthem</li>
+                    <li>Mad Sounds</li>
+                    <li>Fireside</li>
+                    <li>Why'd You Only Call Me When You're High?</li>
+                    <li>Snap Out of It</li>
+                    <li>Knee Socks</li>
+                    <li>I Wanna Be Yours</li>
+                </ol>
+            </section>
+
+            <section class="alb">
+                <h3>Tranquility Base Hotel & Casino</h3>
+                <img src="img/tranquility.webp" alt="album cover">
+                <p class="albdescription">2018 · Šesté Album</p>
+                <p>
+                    Výrazná změna směrem k psychedelickému popu a klavírně orientovanému lounge rocku. Prostřednictvím surrealistického prostředí lunárního hotelu zkoumá konzumní společnost, technologie, slávu a moderní svět.
+                </p>
+                <h4>Seznam Skladeb</h4>
+                <ol>
+                    <li>Star Treatment</li>
+                    <li>One Point Perspective</li>
+                    <li>American Sports</li>
+                    <li>Tranquility Base Hotel & Casino</li>
+                    <li>Golden Trunks</li>
+                    <li>Four Out of Five</li>
+                    <li>The World's First Ever Monster Truck Front Flip</li>
+                    <li>Science Fiction</li>
+                    <li>She Looks Like Fun</li>
+                    <li>Batphone</li>
+                    <li>The Ultracheese</li>
+                </ol>
+            </section>
+
+            <section class="alb">
+                <h3>The Car</h3>
+                <img src="img/car.jpeg" alt="album cover">
+                <p class="albdescription">2022 · Sedmé Album</p>
+                <p>
+                    Filmově laděné album založené na orchestrálních aranžích, elegantních melodiích a jemných funkových prvcích. Jeho   introspektivní texty se zabývají nostalgií, identitou a vztahem mezi realitou a předstíráním.
+                </p>
+                <h4>Seznam Skladeb</h4>
+                <ol>
+                    <li>There'd Better Be a Mirrorball</li>
+                    <li>I Ain't Quite Where I Think I Am</li>
+                    <li>Sculptures of Anything Goes</li>
+                    <li>Jet Skis on the Moat</li>
+                    <li>Body Paint</li>
+                    <li>The Car</li>
+                    <li>Big Ideas</li>
+                    <li>Hello You</li>
+                    <li>Mr Schwartz</li>
+                    <li>Perfect Sense</li>
+                </ol>
+            </section>
+
+        </div>
 </body>
 </html>
